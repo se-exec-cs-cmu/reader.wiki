@@ -31,7 +31,7 @@ At this point, the debugger will not work as intended with your project: The def
       "name": "Debug (Attach)",
       "request": "attach",
       "hostName": "localhost",
-      "projectName": "com.sismics.teedy",
+      "projectName": "com.sismics.reader",
       "port": 8000
     }
   ]
